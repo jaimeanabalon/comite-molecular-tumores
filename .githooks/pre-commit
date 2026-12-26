@@ -1,0 +1,2 @@
+#!/bin/sh
+exec python3 scripts/revisar_privacidad.py --preparados

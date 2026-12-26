@@ -1,0 +1,55 @@
+dominio,variable,tipo_y_categorias,formulario,entra_al_repositorio
+Paciente,Código de estudio,Seudónimo,1,si
+Paciente,Fecha de nacimiento,Fecha,1,derivar: edad en años a la presentación
+Paciente,Sexo,F/M,1,si
+Paciente,Previsión de salud,"Fonasa, isapre, otro",1,si
+Paciente,Antecedentes familiares de cáncer,Sí/no; parentesco y tipo,1,derivar: solo sí/no
+Paciente,Tabaquismo,"Nunca, ex, actual; paquetes-año",1,si
+Diagnóstico,Tumor primario e histología,CIE-O-3 topografía y morfología,1,revisar: riesgo en tumores raros
+Diagnóstico,Fecha de diagnóstico,Fecha,1,derivar: meses hasta la presentación
+Diagnóstico,Estadio al diagnóstico y al CMT,TNM 8.ª ed. o sistema hematológico,1,si
+Diagnóstico,Sitios metastásicos,"SNC, hígado, hueso, pulmón, otro",1,si
+Diagnóstico,ECOG al CMT,0–4,1,si
+Diagnóstico,Líneas sistémicas previas para enfermedad avanzada,Número,1,si
+Presentación,Fecha de presentación,Fecha,1,derivar: año y semestre
+Presentación,Número de presentación,"1, 2, 3…",1,si
+Presentación,Tipo de sesión,"Formal, petit comité",1,si
+Presentación,Motivo de presentación,"Interpretación NGS, decisión terapéutica, indicación de estudio, sospecha germinal, problema diagnóstico, otro",1,si
+Presentación,Pregunta al comité,Texto libre,1,revisar: texto libre
+Estudio molecular,Plataforma y panel,"IHQ, FISH, PCR, NGS tejido, NGS biopsia líquida, otro; nombre y n.º de genes",1,si
+Estudio molecular,Tipo de muestra,"Tejido primario, metástasis, sangre",1,si
+Estudio molecular,Fecha de toma de muestra,Fecha,1,no
+Estudio molecular,Celularidad tumoral,%,1,si
+Estudio molecular,"TMB, MSI, HRD, PD-L1",mut/Mb; MSS/MSI-H; score; TPS/CPS,1,si
+Estudio molecular,Tiempo toma–informe,Días (calculado),1,si
+Alteración,"Gen, variante (HGVS), tipo","SNV, indel, fusión, CNV, splicing",1,revisar: variante germinal o muy rara
+Alteración,VAF y n.º de copias,%; número,1,si
+Alteración,Alteración definitoria,Sí/no (driver o definitoria de entidad),2,si
+Alteración,Nivel ESCAT y OncoKB,"I-A a X; 1 a 4, R1, R2",2,si
+Alteración,Origen sospechado,"Somático, posible germinal, germinal confirmado",2,si
+Valoración CMT,Especialidades presentes,Lista,2,si
+Valoración CMT,Consenso,"Unánime, mayoría, sin consenso",2,si
+Valoración CMT,Clasificación global del caso,"A, B, C, D: definición pendiente",2,si
+Recomendación,Dominio,Ver los dominios en registro.md,2,si
+Recomendación,Detalle y prioridad,"Texto; 1.ª, 2.ª, 3.ª opción",2,revisar: texto libre
+Recomendación,Nivel de evidencia que la sustenta,"ESCAT, aprobación FDA/EMA/ISP, guía NCCN/ESMO",2,si
+Implementación,Implementada,"Sí, parcial, no, pendiente",3,si
+Implementación,Fecha de implementación,Fecha,3,derivar: días desde el informe
+Implementación,Motivo de no implementación,"Sin acceso al fármaco, costo, deterioro clínico, muerte, decisión del paciente, decisión del tratante, ensayo no disponible, otro",3,si
+Tratamiento,"Línea, esquema, intención","Número; fármacos; curativa, paliativa","3, 4",si
+Tratamiento,Guiado por biomarcador,Sí/no; alteración blanco,"3, 4",si
+Tratamiento,Matching score,% de alteraciones relevantes cubiertas,4,si
+Tratamiento,Acceso,"GES, Ley Ricarte Soto, seguro, programa compasivo, ensayo, pago directo",3,si
+Tratamiento,Fechas inicio y fin,Fechas,4,derivar: duración en meses
+Tratamiento,Motivo de fin,"Progresión, toxicidad, completado, muerte, otro",4,si
+Tratamiento,Mejor respuesta,"RC, RP, EE, PE, no evaluable",4,si
+Ensayo clínico,"Ensayo identificado, derivado, enrolado",Sí/no en cada etapa; NCT; país,"2, 3, 4",si
+Ensayo clínico,Barrera,"No elegible, distancia, sin cupo, rechazo, deterioro, otro",3,si
+Germinal,Indicación de estudio germinal,"Sí/no; criterio (ESMO 2023, clínico, familiar)",2,si
+Germinal,"Consejería, estudio realizado y resultado","Sí/no; panel; patogénica, VUS, negativa","3, 4",revisar: afecta a familiares
+Germinal,Familiares estudiados,Número,4,no
+Diagnóstico y pronóstico,Cambio de diagnóstico,Sí/no; diagnóstico previo y nuevo,2,si
+Diagnóstico y pronóstico,Cambio de pronóstico,"Sí/no; mejor, peor; fundamento",2,si
+Seguimiento,Fecha y tipo de progresión,"Fecha; local, sistémica, SNC",4,derivar: meses desde la presentación
+Seguimiento,Estado vital y causa de muerte,"Vivo, fallecido; cáncer, otra; fecha",4,"derivar: estado y meses, sin fecha"
+Seguimiento,Último contacto,Fecha,4,derivar: meses de seguimiento

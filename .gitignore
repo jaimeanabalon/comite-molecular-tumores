@@ -1,0 +1,8 @@
+*
+!*/
+!*.md
+!*.csv
+!*.py
+!.gitignore
+!.githooks/pre-commit
+__pycache__/
