@@ -11,7 +11,7 @@ Repositorio privado del Comité Molecular de Tumores de Clínica Alemana de Sant
 | [agenda](agenda/README.md) | Reglas de agendamiento y plantilla de sesión | Listas para revisar |
 | [datos](datos/registro.md) | Variables del registro y diccionario REDCap del levantamiento | Propuesta, falta fijar las letras A a D |
 | [protocolos](protocolos/README.md) | Registro CMT, RetroCOM, ReCOM, comité frente a IA | RetroCOM aún no se ingresa a ética |
-| [literatura](literatura/README.md) | Índice de artículos con DOI | 17 artículos generales; falta por biomarcador |
+| [literatura](literatura/README.md) | Índice de artículos con DOI | 105 artículos; falta revisar biomarcador, sesión y conclusión |
 | [lineas-investigacion](lineas-investigacion/README.md) | Preguntas abiertas y su sustento | Primera lista |
 | [casos](casos/README.md) | Casos anonimizados | Vacía hasta contar con autorización |
 
