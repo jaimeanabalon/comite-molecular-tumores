@@ -25,7 +25,7 @@ La [carpeta madre en Google Drive](https://drive.google.com/drive/folders/1E4LdF
 | Material | Dónde está la versión que vale |
 |---|---|
 | Normativa, plantillas, agenda, variables e índice de literatura | Este repositorio. En Drive hay copias de lectura |
-| Manual de oncología molecular | Este repositorio. No tiene copia en Drive |
+| Manual de oncología molecular | Este repositorio. En [Drive](https://drive.google.com/drive/folders/1nPAw6ltlxW_xk6EN3Y6DgOohE1Bpxvmo) hay borradores y material de apoyo |
 | PDF de artículos y congresos | Drive |
 | Protocolos en curso y calendario | Claude Docs. Drive y el repositorio los enlazan |
 | Datos identificables | Ninguno de los tres |

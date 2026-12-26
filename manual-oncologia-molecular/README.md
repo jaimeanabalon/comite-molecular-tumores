@@ -42,8 +42,12 @@ Los textos de `titulo` y `resumen` van entre comillas.
 1. **Ningún dato de pacientes.** Un caso no se cuenta aquí, ni siquiera sin nombre. Se escribe lo aprendido en términos generales. Rigen las reglas de [PRIVACIDAD.md](../PRIVACIDAD.md).
 2. **Las notas sin revisar son borradores.** Solo las que tengan `revisado_por` y `revisado` pasan a la referencia en línea. Si el contenido cambia, se revisa de nuevo.
 3. **Toda afirmación clínica lleva su fuente:** un ID del índice de literatura o un DOI.
-4. **No se suben PDF ni imágenes.** Los PDF van en la carpeta de literatura de Drive y los mapas se escriben como texto.
+4. **No se suben PDF ni imágenes.** Los PDF van en la carpeta de literatura de Drive. Las fotos de esquemas y los borradores en Word van en la [carpeta del manual en Drive](https://drive.google.com/drive/folders/1nPAw6ltlxW_xk6EN3Y6DgOohE1Bpxvmo). Aquí los mapas se escriben como texto.
 5. **No se copian textos ni figuras de los artículos.** Se resumen con palabras propias.
+
+## Referencia en línea
+
+`scripts/generar_referencia.py` arma la [página con buscador](https://claude.ai/artifact/DWjHNxbX38iB4mjgGboFbF) que reúne las notas revisadas, el manual de NGS, la escala ESCAT y el índice de literatura. Es una copia: no cambia sola. Después de aprobar notas nuevas hay que generarla y publicarla otra vez, o pedírselo a Claude. Por ahora solo Jaime tiene acceso.
 
 ## Material que ya existe
 
