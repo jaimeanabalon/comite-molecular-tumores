@@ -9,18 +9,23 @@ Hoy hay 105 artículos:
 
 En los artículos de Evidencia, `biomarcador` es la subcarpeta donde estaba guardado el PDF, no una clasificación revisada. Algunos no corresponden a su carpeta: en FGFR hay artículos sobre CDH1, FBXW7, camonsertib y cirugía mamaria. "sin clasificar" son los que estaban sueltos en la carpeta raíz. Conviene corregir esa columna al completar `sesion` y `conclusion`.
 
-El artículo sobre terapia CAR T en tumores sólidos (PMID 27860544) se identificó solo por el DOI, porque no se pudo leer el título del PDF.
+La columna `pdf` enlaza la copia del artículo en la [carpeta de literatura de Drive](https://drive.google.com/drive/folders/1KI_ZKyMoFQP3XoaaqKuwWpVoJSXdkmBs). La tienen 89 artículos; a los otros 16, citados por el SOP y ReCOM, les falta el PDF.
 
-PubMed no informa retractaciones en los 88 artículos de Evidencia. Ocho tienen una corrección publicada: LIT-0020, 0030, 0039, 0050, 0059, 0088, 0092 y 0104.
+El ID LIT-0018 está retirado y no se reutiliza. Correspondía a una revisión sobre CAR T que no está en la carpeta: el PDF era un póster (27P) que solo la citaba.
+
+PubMed no informa retractaciones en los 88 artículos de Evidencia. Nueve tienen una corrección publicada: LIT-0020, 0030, 0039, 0050, 0059, 0088, 0092, 0104 y 0106.
 
 ## Falta indexar
 
-De los 116 PDF revisados, 27 no están en el índice:
+De los 116 PDF revisados, 26 no están en el índice:
 
-- 2 son copias de un mismo artículo sin título legible, en la raíz y en ALK. Podría ser Morris y colaboradores, Science 1994 (doi:10.1126/science.8122112). Falta confirmarlo.
-- 25 parecen pósteres, resúmenes o presentaciones de congresos, y no se buscaron uno por uno en PubMed. Uno de la carpeta General dice que contiene datos no publicados y pide no copiarlo.
+- 24 son pósteres y presentaciones de congresos. Hay copia en la subcarpeta Congresos de Drive.
+- 1 es un póster que dice contener datos no publicados y pide no copiarlo. No se copió.
+- 1 es un libro sobre neoplasias neuroendocrinas. No se copió.
 
-Entre esos 25 está la actualización del estudio PHAROS (BRAF V600E). Existe un artículo casi del mismo título (doi:10.1016/j.jtho.2025.05.023), pero el PDF parece ser el póster.
+Los otros 90 corresponden a 89 artículos, porque el de Morris (LIT-0106) estaba dos veces.
+
+Entre los de congresos está la actualización del estudio PHAROS (BRAF V600E). Existe un artículo casi del mismo título (doi:10.1016/j.jtho.2025.05.023), pero el PDF es la presentación de ESMO 2024.
 
 Tampoco se revisaron los archivos de Word, Excel y PowerPoint de esa carpeta. Seis PDF quedaron fuera porque son o podrían ser de pacientes.
 
@@ -35,4 +40,4 @@ PubMed resuelve dos dudas marcadas en su bibliografía:
 
 ## Agregar un artículo
 
-Copiar la última fila, subir el número del ID y completar al menos biomarcador, título, DOI y sesión. No subir el PDF.
+Copiar la última fila, subir el número del ID y completar al menos biomarcador, título, DOI y sesión. El PDF se guarda en la carpeta de Drive y su enlace va en la columna `pdf`; no se sube a este repositorio.
