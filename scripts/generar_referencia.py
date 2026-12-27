@@ -163,7 +163,7 @@ a{color:var(--pink)}
 <input id="q" type="search" autocomplete="off" placeholder="Por ejemplo: MET, VAF, ESCAT">
 <div id="tipos" role="group" aria-label="Tipo de contenido"></div></div></header>
 <main class="wrap"><aside><h2>Por biomarcador</h2><div id="marcas"></div>
-<p class="nota">En los artículos, el biomarcador es la carpeta donde estaba guardado el PDF. Aún no se revisa uno por uno.</p></aside>
+<p class="nota">En los artículos, el biomarcador viene de la carpeta donde estaba el PDF o lo propuso Claude según el tema. Aún no se revisa uno por uno.</p></aside>
 <section><div class="sup"><p id="cuenta" role="status"></p><button id="limpiar" hidden>Limpiar filtros</button></div>
 <div id="lista"></div>
 <p class="nota">Contenido del repositorio al __FECHA__. Material de apoyo para el comité: confirma cada dato en su fuente antes de usarlo en una decisión clínica.</p></section></main>
