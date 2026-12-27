@@ -12,7 +12,7 @@ En los artículos de Evidencia (Drive), `biomarcador` es la subcarpeta donde est
 
 En los de Evidencia (Mac), que no tenía subcarpetas, `biomarcador` es una propuesta de Claude según el tema del artículo. "CDK4/6" reúne los de resistencia y tratamiento con inhibidores de ciclinas en mama, incluidos los de BRCA y recombinación homóloga.
 
-La columna `pdf` enlaza la copia del artículo en la [carpeta de literatura de Drive](https://drive.google.com/drive/folders/1KI_ZKyMoFQP3XoaaqKuwWpVoJSXdkmBs). La tienen 115 artículos; a los otros 16, citados por el SOP y ReCOM, les falta el PDF.
+La columna `pdf` enlaza la copia del artículo en la [carpeta de literatura de Drive](https://drive.google.com/drive/folders/1KI_ZKyMoFQP3XoaaqKuwWpVoJSXdkmBs). La tienen 128 artículos; a los otros 3, citados por ReCOM (LIT-0010, LIT-0011 y LIT-0013), les falta el PDF, pero su texto completo es gratuito en PMC.
 
 El ID LIT-0018 está retirado y no se reutiliza. Correspondía a una revisión sobre CAR T que no está en la carpeta: el PDF era un póster (27P) que solo la citaba.
 
